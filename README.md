@@ -1,5 +1,4 @@
 # Perturbation-Response-Prediction_pilot
-# Predicting IFN-β response of unknown cell types: a "mini virtual cell" pilot
 
 Cells respond differently to the same perturbation depending on their state. According to our model, if a model has seen how seven immune cell types respond to a stimulus, can it predict how the 8th unknown cell type responds, using only that cell type's unstimulated profile? And how much of that is just a shared "average" response?
 
