@@ -84,5 +84,3 @@ A per-cell response score (mean log-expression of the 50 genes most increased by
 | CD8 T             | 0.29 → 0.73                | 5.2%                          |
 | CD4 T             | 0.21 → 0.61                | 4.6%                          |
 | Megakaryocytes    | 0.06 → 0.11                | 69.6% (one usable donor)      |
-
-Figures: `figures/fig1_model_comparison.png`, `figures/fig2_response_heterogeneity.png` (produced by the notebook).
