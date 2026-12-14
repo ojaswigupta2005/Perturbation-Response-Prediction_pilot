@@ -18,9 +18,9 @@ Kang et al. 2018 PBMCs
 
 # Approach
 
-Leave one cell type and train on the other seven p
-predict change in mean expression (stimulated minus control) of the held-out type
-Score on that type's 100 most differentially expressed genes
+- Leave one cell type and train on the other seven p
+- Predict change in mean expression (stimulated minus control) of the held-out type
+- Score on that type's 100 most differentially expressed genes
 
 Controls
 
